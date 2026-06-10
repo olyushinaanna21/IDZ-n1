@@ -1,0 +1,23 @@
+site_name: "Анализатор конфигураций маршрутизаторов, ИДЗ №1, вариант №3"
+site_description: "Документация проекта"
+site_author: "Олюшина Анна Владимировна, студентка гр. АИБ-24-2"
+
+theme:
+  name: "mkdocs"
+
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [.]
+          options:
+            show_source: true
+            show_root_heading: true
+
+nav:
+  - Главная: index.md
+  - Генерация данных: generate.md
+  - Класс Config: analyzer.md
+  - Main модуль: main.md
+  - Тестирование: test.md
+  - Отчёты: reports.md
